@@ -1,7 +1,45 @@
+# Python
 __pycache__/
 *.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+
+# Virtual Environment
 .venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Outputs (generated at runtime)
+outputs/segmented/
+outputs/reports/
+outputs/comparison/
+outputs/charts/
+outputs/logs/
+
+# Docs (generated)
+docs/*.png
+docs/*.pdf
+
+# Jupyter
+notebooks/.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment variables
 .env
-dataset/
-outputs/
-.ipynb_checkpoints/

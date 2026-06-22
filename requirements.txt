@@ -1,4 +1,18 @@
-opencv-python-headless==4.9.0.80
+# Brain Tumor DFS - Requirements
+# Core Image Processing
+opencv-python==4.9.0.80
 numpy==1.26.4
+
+# GUI Framework
+customtkinter==5.2.2
+Pillow==10.3.0
+
+# Data & Visualization
 matplotlib==3.8.3
-streamlit==1.32.0
+pandas==2.2.1
+
+# PDF Report Generation
+reportlab==4.1.0
+
+# Utilities
+python-dateutil==2.9.0
